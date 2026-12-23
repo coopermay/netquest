@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetQuest</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="world/world.css">
+<script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
+</head>
+<body class="world">
+<canvas id="gl" aria-label="3D world"></canvas>
+
+<div id="hud">
+  <div id="where"></div>
+  <div id="zone" hidden></div>
+  <div id="cross" aria-hidden="true"></div>
+  <div id="prompt" role="status"></div>
+  <div id="toast" role="status"></div>
+  <div id="fps" aria-hidden="true"></div>
+  <div id="choice" hidden></div>
+  <canvas id="mini" width="230" height="190" hidden aria-label="Map"></canvas>
+  <div id="keys"><kbd>W A S D</kbd> move · <kbd>mouse</kbd> look · <kbd>E</kbd> use · <kbd>Shift</kbd> run · <kbd>C</kbd> codex · <kbd>Esc</kbd> free the mouse</div>
+</div>
+
+<div id="panel" hidden>
+  <div class="bar"><span>TERMINAL</span><button id="closePanel">Close (Esc)</button></div>
+  <main id="app"></main>
+</div>
+
+<div id="card" hidden role="dialog" aria-modal="true"><div class="inner"></div></div>
+
+<div id="title">
+  <div class="inner">
+    <h1>NETQUEST</h1>
+    <p>COMP 4320 from the inside. You are a packet. Three connected worlds, one for each scale of a network:</p>
+    <ul>
+      <li><b>The Homelab</b>: one wire. Framing, errors, and who gets to talk.</li>
+      <li><b>The City</b>: many routers. Finding a path.</li>
+      <li><b>The Stack</b>: five floors, one per layer. End-to-end delivery.</li>
+    </ul>
+    <p>Sixteen 3D zones start from the glowing pedestals. Terminals run the chapter games. Data shards are hidden in all three worlds.</p>
+    <button id="enter" class="primary">Enter</button>
+    <p class="small"><a href="classic.html">Flat version, no 3D</a></p>
+  </div>
+</div>
+
+<script src="logic.js"></script>
+<script src="sims.js"></script>
+<script src="engine.js"></script>
+<script src="chapters-link.js"></script>
+<script src="chapters-net.js"></script>
+<script src="chapters-bonus.js"></script>
+<script type="module" src="world/main.js"></script>
+</body>
+</html>
