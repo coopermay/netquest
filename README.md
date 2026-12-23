@@ -4,6 +4,10 @@ COMP 4320 (Introduction to Computer Networks) as a first-person 3D game. Three c
 
 ## Play
 
+**[Play it in your browser](https://coopermay.github.io/netquest/)**. It needs a computer with a keyboard and mouse.
+
+To run it on your own machine:
+
 ```bash
 python3 -m http.server 8791
 ```
