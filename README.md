@@ -108,3 +108,7 @@ Inside a stage, `await z.quiz(question, [right, ...wrong], why)` asks on the HUD
 ## Where the content comes from
 
 Chapters 1 to 10 follow Auburn's Spring 2016 COMP 4320 syllabus (Tanenbaum and Wetherall, *Computer Networks*). Chapters 11 and 12 add what most current courses cover on top: subnetting, NAT, the TCP handshake, HTTP and TLS. If the real syllabus differs, the chapter list is the thing to change.
+
+## License
+
+[MIT](LICENSE)
